@@ -10,17 +10,21 @@ type Radek = [
   hloubka?: 'zakladni' | 'hlubsi',
 ];
 
-// Zdroj razeni CZ: konkretni kniha Nove skoly per rocnik a oblast
-// (citanka pro cteni a literaturu, ucebnice CJ pro jazyk a sloh).
-// 2. rocnik jazyk/sloh podle ramce RVP ZV (obsah AMOS CJ 2 NOT_VERIFIED).
+// Zdroj razeni CZ: konkretni kniha per rocnik a oblast. Cteni a literatura
+// podle Hravych citanek (Taktik, od 18. 12. 2026), jazyk a sloh podle
+// ucebnic CJ Nove skoly. 1. rocnik cteni (pismena, slabiky) podle Duhove
+// rady, literatura podle Hrave citanky 1. 2. rocnik jazyk/sloh podle ramce
+// RVP ZV (obsah AMOS CJ 2 NOT_VERIFIED).
 function zdrojCs(rocnik: Rocnik, oblast: Oblast): string {
   if (rocnik === 0) return 'rvp-zv';
-  if (rocnik === 1) return 'cz-r1-duhova';
-  if (rocnik === 2) {
-    return oblast === 'literatura' || oblast === 'cteni' ? 'cz-r2-citanka' : 'rvp-zv';
+  if (rocnik === 1) {
+    return oblast === 'literatura' ? 'cz-r1-hrava-citanka' : 'cz-r1-duhova';
   }
-  const citanka = oblast === 'literatura' || oblast === 'cteni';
-  return `cz-r${rocnik}-${citanka ? 'citanka' : 'cj'}`;
+  if (oblast === 'literatura' || oblast === 'cteni') {
+    return `cz-r${rocnik}-hrava-citanka`;
+  }
+  if (rocnik === 2) return 'rvp-zv';
+  return `cz-r${rocnik}-cj`;
 }
 
 const RADKY: Radek[] = [

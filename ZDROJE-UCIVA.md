@@ -192,6 +192,105 @@ Tento soubor je generovaný z `src/obsah/zdroje.ts` skriptem
 - Zdroj ověření: https://www.nns.cz/dolozky/
 - Datum ověření: 18. 12. 2026
 
+## Hravá čítanka 1 - nová edice – revidované RVP ZV
+
+- Nakladatelství: Taktik
+- Ročníky: 1. ročník
+- Předmět: Čítanka
+- Doložka: č. j. MSMT-4522/2026-3, platnost do 10. 11. 2029 (3 roky od 10. 11. 2026)
+- Co z ní používáme: Řazení témat čtení s porozuměním a literatury a typy úloh k textu v mapě učiva; texty a úlohy aplikace jsou vlastní. Nová edice v souladu s revidovaným RVP ZV (RVP ZV 2025).
+- Zdroj ověření: https://www.etaktik.cz/file/a9fc6578dda1c27de99db846b8c239fab6e047f26a7179ffe933bcd149372a90
+- Datum ověření: 18. 12. 2026
+
+## Hravá čítanka 2 - nová edice - revidované RVP ZV
+
+- Nakladatelství: Taktik
+- Ročníky: 2. ročník
+- Předmět: Čítanka
+- Doložka: č. j. MSMT-4777/2026-3, platnost do 10. 11. 2029 (3 roky od 10. 11. 2026)
+- Co z ní používáme: Řazení témat čtení s porozuměním a literatury a typy úloh k textu v mapě učiva; texty a úlohy aplikace jsou vlastní. Nová edice v souladu s revidovaným RVP ZV (RVP ZV 2025).
+- Zdroj ověření: https://www.etaktik.cz/file/b4a02e81d0add3e71b093b24c5c7fdad8347768e994e89630f481b0344f1e77b
+- Datum ověření: 18. 12. 2026
+
+## Hravá čítanka 3
+
+- Nakladatelství: Taktik
+- Ročníky: 3. ročník
+- Předmět: Čítanka
+- Autoři: Jana Olžbutová
+- Rok vydání: 2017
+- ISBN: 978-80-7563-060-5
+- Doložka: NOT_VERIFIED (ověření čeká)
+- Co z ní používáme: Řazení témat čtení s porozuměním a literatury a typy úloh k textu v mapě učiva; texty a úlohy aplikace jsou vlastní. Seznam doložek nakladatele k 18. 12. 2026 uvádí „Doložka udělena“, označení revidovaného RVP ZV u titulu neuvádí; č. j. a platnost se z veřejného dopisu MŠMT ověřit nepodařilo (NOT_VERIFIED).
+- Zdroj ověření: https://www.etaktik.cz/clanek/casto-kladene-dotazy/schvalovaci-dolozky/nase-dolozky/
+- Datum ověření: 18. 12. 2026
+
+## Hravá čítanka 4
+
+- Nakladatelství: Taktik
+- Ročníky: 4. ročník
+- Předmět: Čítanka
+- Autoři: Zdena Effová
+- Rok vydání: 2017
+- ISBN: 978-80-7563-061-2
+- Doložka: NOT_VERIFIED (ověření čeká)
+- Co z ní používáme: Řazení témat čtení s porozuměním a literatury a typy úloh k textu v mapě učiva; texty a úlohy aplikace jsou vlastní. Seznam doložek nakladatele k 18. 12. 2026 uvádí „Doložka udělena“, označení revidovaného RVP ZV u titulu neuvádí; č. j. a platnost se z veřejného dopisu MŠMT ověřit nepodařilo (NOT_VERIFIED).
+- Zdroj ověření: https://www.etaktik.cz/clanek/casto-kladene-dotazy/schvalovaci-dolozky/nase-dolozky/
+- Datum ověření: 18. 12. 2026
+
+## Hravá čítanka 5
+
+- Nakladatelství: Taktik
+- Ročníky: 5. ročník
+- Předmět: Čítanka
+- Autoři: Jana Olžbutová
+- Rok vydání: 2017
+- ISBN: 978-80-7563-062-9
+- Doložka: NOT_VERIFIED (ověření čeká)
+- Co z ní používáme: Řazení témat čtení s porozuměním a literatury a typy úloh k textu v mapě učiva; texty a úlohy aplikace jsou vlastní. Seznam doložek nakladatele k 18. 12. 2026 uvádí „Doložka udělena“, označení revidovaného RVP ZV u titulu neuvádí; č. j. a platnost se z veřejného dopisu MŠMT ověřit nepodařilo (NOT_VERIFIED).
+- Zdroj ověření: https://www.etaktik.cz/clanek/casto-kladene-dotazy/schvalovaci-dolozky/nase-dolozky/
+- Datum ověření: 18. 12. 2026
+
+## Hravá čítanka 6
+
+- Nakladatelství: Taktik
+- Ročníky: 6. ročník
+- Předmět: Čítanka
+- Doložka: č. j. MSMT-27976/2022-18, platnost do 20. 6. 2029 (6 let od 20. 6. 2023)
+- Co z ní používáme: Řazení témat čtení s porozuměním a literatury a typy úloh k textu v mapě učiva; texty a úlohy aplikace jsou vlastní. Seznam doložek označení revidovaného RVP ZV u titulu neuvádí.
+- Zdroj ověření: https://www.etaktik.cz/file/71dcecfeeac884cd2de383d7492e011d25bc7777b434d41b749e0bedb5704ef1
+- Datum ověření: 18. 12. 2026
+
+## Hravá čítanka 7
+
+- Nakladatelství: Taktik
+- Ročníky: 7. ročník
+- Předmět: Čítanka
+- Doložka: č. j. MSMT-27976/2022-18, platnost do 20. 6. 2029 (6 let od 20. 6. 2023)
+- Co z ní používáme: Řazení témat čtení s porozuměním a literatury a typy úloh k textu v mapě učiva; texty a úlohy aplikace jsou vlastní. Seznam doložek označení revidovaného RVP ZV u titulu neuvádí.
+- Zdroj ověření: https://www.etaktik.cz/file/826a2a5146749c31e794a8a5bb89fa5e2a185cf1d6142d3264b6a0a3c3368b97
+- Datum ověření: 18. 12. 2026
+
+## Hravá čítanka 8
+
+- Nakladatelství: Taktik
+- Ročníky: 8. ročník
+- Předmět: Čítanka
+- Doložka: č. j. MSMT-14907/2023-15, platnost do 25. 9. 2029 (6 let od 25. 9. 2023)
+- Co z ní používáme: Řazení témat čtení s porozuměním a literatury a typy úloh k textu v mapě učiva; texty a úlohy aplikace jsou vlastní. Seznam doložek označení revidovaného RVP ZV u titulu neuvádí.
+- Zdroj ověření: https://www.etaktik.cz/file/f9593161349365d46a5071562f272d32c3a7aa9c2ea538af57a39a9a3b663589
+- Datum ověření: 18. 12. 2026
+
+## Hravá čítanka 9
+
+- Nakladatelství: Taktik
+- Ročníky: 9. ročník
+- Předmět: Čítanka
+- Doložka: č. j. MSMT-7185/2024-3, platnost do 4. 7. 2030 (6 let od 4. 7. 2024)
+- Co z ní používáme: Řazení témat čtení s porozuměním a literatury a typy úloh k textu v mapě učiva; texty a úlohy aplikace jsou vlastní. Seznam doložek označení revidovaného RVP ZV u titulu neuvádí.
+- Zdroj ověření: https://www.etaktik.cz/file/cca5584e6e849323f9b7b884694f444ad21e76a3617559940e55efebc789cfe3
+- Datum ověření: 18. 12. 2026
+
 ## Školní vzdělávací program Základní školy Přelouč, Masarykovo náměstí 45
 
 - Nakladatelství: Základní škola Přelouč, Masarykovo náměstí 45

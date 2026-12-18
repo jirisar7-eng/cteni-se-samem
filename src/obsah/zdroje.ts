@@ -39,6 +39,21 @@ function knihaCs(
   };
 }
 
+const TAKTIK_DOLOZKY = 'https://www.etaktik.cz/clanek/casto-kladene-dotazy/schvalovaci-dolozky/nase-dolozky/';
+const POUZITI_HRAVA = 'Řazení témat čtení s porozuměním a literatury a typy úloh k textu v mapě učiva; texty a úlohy aplikace jsou vlastní.';
+
+function knihaTaktik(
+  id: string, nazev: string, rocniky: string,
+  dolozka: Zdroj['dolozka'], pouziti: string, urlOvereni: string,
+  autori?: string, rokVydani?: string, isbn?: string,
+): Zdroj {
+  return {
+    id, typ: 'kniha', jazyk: 'cs', nazev, nakladatelstvi: 'Taktik',
+    rocniky, predmet: 'Čítanka', autori, rokVydani, isbn, dolozka, pouziti,
+    urlOvereni, datumOvereni: DATUM,
+  };
+}
+
 export const ZDROJE: Zdroj[] = [
   {
     id: 'rvp-zv', typ: 'ramec', jazyk: 'cs',
@@ -105,6 +120,47 @@ export const ZDROJE: Zdroj[] = [
   knihaCs('cz-r9-citanka', 'Čítanka 9', '9. ročník', 'Čítanka',
     { cisloJednaci: 'MSMT-16652/2025-3', platnostDo: '1. 10. 2031' },
     'Řazení témat literatury 9. ročníku; soulad s RVP ZV 2025 posouzen.'),
+  // Hrave citanky (Taktik), pridano 18. 12. 2026 na rozhodnuti Jiriho.
+  // Seznam dolozek nakladatele k 18. 12. 2026 uvadi u vsech rocniku
+  // "Dolozka udelena"; c. j. a platnost overeny z dopisu MSMT, kde to slo.
+  knihaTaktik('cz-r1-hrava-citanka', 'Hravá čítanka 1 - nová edice – revidované RVP ZV',
+    '1. ročník',
+    { cisloJednaci: 'MSMT-4522/2026-3', platnostDo: '10. 11. 2029 (3 roky od 10. 11. 2026)' },
+    `${POUZITI_HRAVA} Nová edice v souladu s revidovaným RVP ZV (RVP ZV 2025).`,
+    'https://www.etaktik.cz/file/a9fc6578dda1c27de99db846b8c239fab6e047f26a7179ffe933bcd149372a90'),
+  knihaTaktik('cz-r2-hrava-citanka', 'Hravá čítanka 2 - nová edice - revidované RVP ZV',
+    '2. ročník',
+    { cisloJednaci: 'MSMT-4777/2026-3', platnostDo: '10. 11. 2029 (3 roky od 10. 11. 2026)' },
+    `${POUZITI_HRAVA} Nová edice v souladu s revidovaným RVP ZV (RVP ZV 2025).`,
+    'https://www.etaktik.cz/file/b4a02e81d0add3e71b093b24c5c7fdad8347768e994e89630f481b0344f1e77b'),
+  knihaTaktik('cz-r3-hrava-citanka', 'Hravá čítanka 3', '3. ročník',
+    'NOT_VERIFIED',
+    `${POUZITI_HRAVA} Seznam doložek nakladatele k 18. 12. 2026 uvádí „Doložka udělena“, označení revidovaného RVP ZV u titulu neuvádí; č. j. a platnost se z veřejného dopisu MŠMT ověřit nepodařilo (NOT_VERIFIED).`,
+    TAKTIK_DOLOZKY, 'Jana Olžbutová', '2017', '978-80-7563-060-5'),
+  knihaTaktik('cz-r4-hrava-citanka', 'Hravá čítanka 4', '4. ročník',
+    'NOT_VERIFIED',
+    `${POUZITI_HRAVA} Seznam doložek nakladatele k 18. 12. 2026 uvádí „Doložka udělena“, označení revidovaného RVP ZV u titulu neuvádí; č. j. a platnost se z veřejného dopisu MŠMT ověřit nepodařilo (NOT_VERIFIED).`,
+    TAKTIK_DOLOZKY, 'Zdena Effová', '2017', '978-80-7563-061-2'),
+  knihaTaktik('cz-r5-hrava-citanka', 'Hravá čítanka 5', '5. ročník',
+    'NOT_VERIFIED',
+    `${POUZITI_HRAVA} Seznam doložek nakladatele k 18. 12. 2026 uvádí „Doložka udělena“, označení revidovaného RVP ZV u titulu neuvádí; č. j. a platnost se z veřejného dopisu MŠMT ověřit nepodařilo (NOT_VERIFIED).`,
+    TAKTIK_DOLOZKY, 'Jana Olžbutová', '2017', '978-80-7563-062-9'),
+  knihaTaktik('cz-r6-hrava-citanka', 'Hravá čítanka 6', '6. ročník',
+    { cisloJednaci: 'MSMT-27976/2022-18', platnostDo: '20. 6. 2029 (6 let od 20. 6. 2023)' },
+    `${POUZITI_HRAVA} Seznam doložek označení revidovaného RVP ZV u titulu neuvádí.`,
+    'https://www.etaktik.cz/file/71dcecfeeac884cd2de383d7492e011d25bc7777b434d41b749e0bedb5704ef1'),
+  knihaTaktik('cz-r7-hrava-citanka', 'Hravá čítanka 7', '7. ročník',
+    { cisloJednaci: 'MSMT-27976/2022-18', platnostDo: '20. 6. 2029 (6 let od 20. 6. 2023)' },
+    `${POUZITI_HRAVA} Seznam doložek označení revidovaného RVP ZV u titulu neuvádí.`,
+    'https://www.etaktik.cz/file/826a2a5146749c31e794a8a5bb89fa5e2a185cf1d6142d3264b6a0a3c3368b97'),
+  knihaTaktik('cz-r8-hrava-citanka', 'Hravá čítanka 8', '8. ročník',
+    { cisloJednaci: 'MSMT-14907/2023-15', platnostDo: '25. 9. 2029 (6 let od 25. 9. 2023)' },
+    `${POUZITI_HRAVA} Seznam doložek označení revidovaného RVP ZV u titulu neuvádí.`,
+    'https://www.etaktik.cz/file/f9593161349365d46a5071562f272d32c3a7aa9c2ea538af57a39a9a3b663589'),
+  knihaTaktik('cz-r9-hrava-citanka', 'Hravá čítanka 9', '9. ročník',
+    { cisloJednaci: 'MSMT-7185/2024-3', platnostDo: '4. 7. 2030 (6 let od 4. 7. 2024)' },
+    `${POUZITI_HRAVA} Seznam doložek označení revidovaného RVP ZV u titulu neuvádí.`,
+    'https://www.etaktik.cz/file/cca5584e6e849323f9b7b884694f444ad21e76a3617559940e55efebc789cfe3'),
   {
     id: 'svp-skoly', typ: 'ramec', jazyk: 'cs',
     nazev: 'Školní vzdělávací program Základní školy Přelouč, Masarykovo náměstí 45',
