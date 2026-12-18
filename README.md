@@ -1,8 +1,8 @@
 # Čtení se Samem
 
-Alfa **0.1.0**, lokální build ke schválení Jiřím (18. 12. 2026).
-Nic není pushnuté, nasazené ani publikované; repo ani karta v Controlu
-nevznikly.
+Alfa **0.1.0** schválená Jiřím 18. 12. 2026, zdroj pushnutý do tohoto
+repa a APK sestavené přes GitHub Actions. Nic není nasazené ani
+publikované veřejnosti; karta v Controlu je prepared/skrytá.
 
 Kompletní učivo českého/slovenského jazyka a literatury pro 1.–9. třídu
 ZŠ (CZ i SK) plus předškolní start: velká písmena, slabiky a slova podle
@@ -93,9 +93,8 @@ node scripts/generuj-zdroje-md.mjs  # přegeneruje ZDROJE-UCIVA.md z dat
 ```
 
 Android: package `cz.tatovacesta.ctenisesamem`, versionCode 1, verze
-0.1.0. APK v tomto prostředí sestavit nelze (chybí JDK a Android SDK)
-a cesta přes GitHub CI vyžaduje push — **APK NOT_VERIFIED**, test na
-zařízení **NOT_VERIFIED**.
+0.1.0. APK 0.1.0 sestavilo GitHub Actions (běh č. 1, success) a bylo
+ověřené; test na zařízení **NOT_VERIFIED**.
 
 ## Otevřené položky a brány
 
