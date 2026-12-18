@@ -26,6 +26,14 @@ jobs:
           npm run typecheck
       - name: Expo prebuild (Android)
         run: npx expo prebuild --platform android --no-install
+      - name: Remove foojay toolchain plugin (Java 17 is already installed)
+        run: |
+          # Expo template adds the foojay-resolver plugin for automatic JDK
+          # provisioning. setup-java already provides Temurin 17, so the
+          # plugin is unnecessary and its resolution can fail the build
+          # when the Gradle Plugin Portal is unreachable (18. 12. 2026).
+          sed -i '/foojay-resolver-convention/d' android/settings.gradle
+          grep -n "foojay" android/settings.gradle && exit 1 || echo "foojay plugin removed"
       - name: Build release APK (debug signing, internal test)
         working-directory: android
         run: ./gradlew assembleRelease --no-daemon
